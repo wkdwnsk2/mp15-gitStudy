@@ -4,5 +4,5 @@ namespace ConsoleApp1_Github;
 
 public class Player
 {
-    CalendarWeekRule
+    
 }
